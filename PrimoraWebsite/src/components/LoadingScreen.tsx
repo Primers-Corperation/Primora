@@ -47,7 +47,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
       exit={{ opacity: 0, y: -24 }}
       transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
     >
-      {/* 3D perspective grid — recedes into the distance */}
+      {/* 3D perspective grid - recedes into the distance */}
       <div
         className="absolute inset-0 pointer-events-none overflow-hidden"
         style={{ perspective: '600px', perspectiveOrigin: '50% 0%' }}

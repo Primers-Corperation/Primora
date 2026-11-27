@@ -178,7 +178,7 @@ export default function HeroScene() {
       raf = requestAnimationFrame(animate);
       const t = clock.getElapsedTime();
 
-      // Crystal — mouse-driven + slow auto-spin
+      // Crystal - mouse-driven + slow auto-spin
       crystal.rotation.x += (-my * 0.2 - crystal.rotation.x) * 0.035;
       crystal.rotation.y += ( mx * 0.25 - crystal.rotation.y + t * 0.003) * 0.035;
       crystal.rotation.y += 0.002;

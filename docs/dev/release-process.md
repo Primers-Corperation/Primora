@@ -42,7 +42,7 @@ release publish. Use this to verify installer changes before tagging.
 `<Files Include="$(PublishDir)\**" />`. It does not enumerate files, so adding or removing a
 dependency needs no installer change.
 
-This replaced a hand-written list of seven files that was wrong in both directions — it omitted
+This replaced a hand-written list of seven files that was wrong in both directions - it omitted
 all 38 dependency assemblies and the 11 localized satellite folders, and it named five XML files
 that publish never produces because Primora writes them into `%AppData%` at runtime.
 
@@ -59,8 +59,8 @@ inside the MSI for no benefit.
 ```
 
 That URL has to be edited by hand for every release, and the site's download button 404s if
-anyone forgets. Once the first release built by this workflow has published — so that
-`Primora-Setup.exe` exists as an asset — change the destination to:
+anyone forgets. Once the first release built by this workflow has published - so that
+`Primora-Setup.exe` exists as an asset - change the destination to:
 
 ```
 https://github.com/Primers-Corperation/Primora/releases/latest/download/Primora-Setup.exe
@@ -71,7 +71,7 @@ or the download button breaks immediately.
 
 Note there are **two** copies of this redirect, `vercel.json` at the repo root and
 `PrimoraWebsite/vercel.json`. Only the one under the project's configured Root Directory is
-applied — the Vercel project reports framework `vite`, which points at `PrimoraWebsite`. Update
+applied - the Vercel project reports framework `vite`, which points at `PrimoraWebsite`. Update
 both, or delete the unused one once you have confirmed which is live.
 
 ## Website deployment is not wired to this repository
@@ -108,7 +108,7 @@ Repository → `Primers-Corperation/Primora`**.
 
 **Then set Root Directory to `PrimoraWebsite`** under Settings → General. Without it the build runs
 at the repo root, finds no Vite app, and every deployment fails. It also decides which of the two
-`vercel.json` files applies — with the root directory set, `PrimoraWebsite/vercel.json` is live and
+`vercel.json` files applies - with the root directory set, `PrimoraWebsite/vercel.json` is live and
 the copy at the repo root is dead and should be deleted.
 
 Useful identifiers: team `team_MwxhyF3Jeim5PzdtqApbHDKG` (`primers`), project
@@ -117,7 +117,7 @@ Useful identifiers: team `team_MwxhyF3Jeim5PzdtqApbHDKG` (`primers`), project
 ### Meanwhile: deploying from Actions
 
 `.github/workflows/deploy-website.yml` deploys the site from this repository without the Git
-integration — production on pushes to `main`, a preview on pull requests, both scoped to changes
+integration - production on pushes to `main`, a preview on pull requests, both scoped to changes
 under `PrimoraWebsite/`. It needs one secret:
 
 1. Create a token at <https://vercel.com/account/tokens>, scoped to the `primers` team.
@@ -125,7 +125,7 @@ under `PrimoraWebsite/`. It needs one secret:
 
 The team and project IDs are in the workflow's `env:` block. They are public identifiers, not
 secrets. The workflow runs `vercel pull` from the repository root so the project's **Root
-Directory** setting decides what gets built — so that setting still needs to be `PrimoraWebsite`,
+Directory** setting decides what gets built - so that setting still needs to be `PrimoraWebsite`,
 exactly as for the Git integration.
 
 This is a stopgap, not the destination. Relinking is better: it restores per-PR preview

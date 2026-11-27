@@ -1,10 +1,10 @@
 # Primora v2.0.0
 
-**The premium evolution of precision gamepad mapping.**
+Controller mapping for Windows, built on DS4Windows.
 
-Primora is the high-fidelity successor to legacy mapping tools, re-engineered for absolute reliability and ultra-low latency. Supporting DualSense, DS4, Switch Pro, and JoyCon peripherals, Primora bridges the gap between human intent and digital execution with zero compromises.
+Primora makes DualSense, DualShock 4, Switch Pro and Joy-Con controllers work in Windows games. It adds stick smoothing, controller health tracking, per-game profiles and analytics on top of the DS4Windows core.
 
-## ✨ Key Features 
+## Key features
 
 - **Liquid Glass UI**: Complete visual overhaul with monochrome clarity, ultra-thin borders, and dynamic background breathing
 - **Neuro-Kinetic Pipeline**: One-Euro Filter smoothing (0.8ms latency) + real-time hardware health monitoring
@@ -14,7 +14,7 @@ Primora is the high-fidelity successor to legacy mapping tools, re-engineered fo
 - **Intelligent Power Hub**: Automated Low Power Mode (<20% battery) with performance throttling
 - **Desktop + Web**: Native WPF app + modern React website with Three.js visualization
 
-## 📁 Project Structure
+## Project structure
 
 ```
 Primora/
@@ -33,9 +33,9 @@ Primora/
 └── README.md            # This file
 ```
 
-## 🏗️ About Primora
+## About Primora
 
-This project represents a complete evolution of the controller mapping vision, optimized for modern hardware synergy. We focus on the bridge between high-frequency controller signals and virtual output accuracy, ensuring mathematical peak performance.
+Primora continues the DS4Windows line of controller mapping tools. The work so far has gone into lower input latency, smoothing for worn sticks and tracking controller health over time.
 
 ## License
 

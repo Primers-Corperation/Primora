@@ -63,15 +63,15 @@ export default function GamepadSection() {
                   ].join(', '),
                 }}
               >
-                Your Controller.{' '}
+                Your controller,{' '}
                 <em className="font-display italic" style={{ color: 'rgba(137,170,204,0.7)' }}>
-                  Reimagined.
+                  measured.
                 </em>
               </h2>
 
               <p className="text-sm md:text-base text-dim font-sans leading-relaxed max-w-md">
-                Primora transforms raw hardware signals into precision-calibrated input streams. Every axis,
-                trigger, and haptic motor is profiled, monitored, and optimized in real time.
+                Primora reads every axis, trigger and haptic motor, and tracks stick drift and button
+                wear over time so you know when a controller is going bad.
               </p>
             </motion.div>
 

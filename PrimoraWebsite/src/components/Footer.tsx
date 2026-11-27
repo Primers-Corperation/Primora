@@ -53,7 +53,7 @@ export default function Footer() {
           <div>
             <p className="text-[11px] text-dim uppercase tracking-[0.35em] font-sans mb-2">Get Started</p>
             <h2 className="font-display text-3xl md:text-5xl text-fg leading-tight">
-              Download & <em className="italic text-fg/60">Elevate</em>
+              Download <em className="italic text-fg/60">Primora</em>
             </h2>
           </div>
 

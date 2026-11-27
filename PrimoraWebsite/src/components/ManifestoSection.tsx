@@ -6,9 +6,9 @@ gsap.registerPlugin(ScrollTrigger);
 
 // Each group is one "beat" in the scroll story
 const BEATS = [
-  { words: ['YOUR', 'SETUP.'],                        italic: [false, true]  },
-  { words: ['RE—ENGINEERED.'],                        italic: [true]          },
-  { words: ['EVERY', 'MILLISECOND.', 'PERFECTED.'],   italic: [false, true, false] },
+  { words: ['YOUR', 'BUTTONS.'],                      italic: [false, true]  },
+  { words: ['YOUR LAYOUT.'],                          italic: [true]          },
+  { words: ['SAVED', 'PER', 'GAME.'],                 italic: [false, true, false] },
 ];
 
 
@@ -34,7 +34,7 @@ export default function ManifestoSection() {
         },
       });
 
-      // Beat 0 — illuminate
+      // Beat 0 - illuminate
       if (lineRefs[0].current) {
         tl.to(
           lineRefs[0].current.querySelectorAll('.mc'),
@@ -43,7 +43,7 @@ export default function ManifestoSection() {
         );
       }
 
-      // Beat 1 — fade 0 out, illuminate 1
+      // Beat 1 - fade 0 out, illuminate 1
       if (lineRefs[0].current) {
         tl.to(
           lineRefs[0].current.querySelectorAll('.mc'),
@@ -59,7 +59,7 @@ export default function ManifestoSection() {
         );
       }
 
-      // Beat 2 — fade 1 out, illuminate 2
+      // Beat 2 - fade 1 out, illuminate 2
       if (lineRefs[1].current) {
         tl.to(
           lineRefs[1].current.querySelectorAll('.mc'),
@@ -130,7 +130,7 @@ export default function ManifestoSection() {
 
         {/* Small eyebrow */}
         <p className="text-[10px] text-dim uppercase tracking-[0.4em] font-sans mb-10 z-10">
-          Primora v2.0.0 — Manifesto
+          Primora v2.0.0 · Manifesto
         </p>
 
         {/* The three beats, stacked */}

@@ -7,7 +7,7 @@ updates:
     schedule:
       interval: "monthly"
 
-  # Website dependencies — React, Vite, Three.js, GSAP. These were not watched at
+  # Website dependencies - React, Vite, Three.js, GSAP. These were not watched at
   # all, so the site received neither version updates nor security alerts.
   # Minor and patch bumps are grouped into one pull request to keep the noise down;
   # majors still arrive separately because they are the ones worth reading.

@@ -8,7 +8,7 @@ name: Deploy Website
 # docs/dev/release-process.md.
 #
 # If the project is ever relinked to this repository, Vercel's native Git
-# integration supersedes this workflow — delete it then, rather than having both
+# integration supersedes this workflow - delete it then, rather than having both
 # deploy the same commit.
 
 on:
@@ -33,7 +33,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Not secrets — these are public identifiers for the Vercel team and project.
+  # Not secrets - these are public identifiers for the Vercel team and project.
   # Only VERCEL_TOKEN is sensitive and it lives in repository secrets.
   VERCEL_ORG_ID: team_MwxhyF3Jeim5PzdtqApbHDKG
   VERCEL_PROJECT_ID: prj_FNVe0M9aHbvvmYAOb47V1mHDbMNh
@@ -52,7 +52,7 @@ jobs:
           cache-dependency-path: PrimoraWebsite/package-lock.json
 
       # Missing credentials fail a production deploy loudly, but only skip a
-      # preview — a pull request should not go red because an optional preview
+      # preview - a pull request should not go red because an optional preview
       # could not be published. Reports something readable either way, rather
       # than an opaque Vercel CLI auth error.
       - name: Check credentials

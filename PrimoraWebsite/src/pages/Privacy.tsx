@@ -12,7 +12,7 @@ const sections = [
   },
   {
     id: 'app-data',
-    title: '2. Desktop Application — Data Handling',
+    title: '2. Desktop Application - Data Handling',
     body: `Primora operates entirely on your local machine. The application does not transmit controller input data, button mappings, profiles, or any gameplay-related information to our servers or any third party.\n\nThe following data remains stored locally on your device only:\n• Controller input streams and calibration values\n• Custom profiles and button mapping configurations\n• Mechanical health scores and analytics (drift, chatter, latency metrics)\n• License tier information (Free / Pro / Elite)\n• Application preferences and settings\n\nNone of this data leaves your device unless you explicitly export it yourself.`,
   },
   {
@@ -33,7 +33,7 @@ const sections = [
   {
     id: 'third-party',
     title: '6. Third-Party Components',
-    body: `Primora installs and integrates with the following third-party drivers and runtimes on your machine:\n• ViGEmBus (Nefarius Software Solutions) — virtual gamepad driver\n• Microsoft .NET 8 Desktop Runtime\n• Microsoft Visual C++ Redistributable\n\nThese components are governed by their respective licenses and privacy policies. Primora does not share your data with any of these providers.`,
+    body: `Primora installs and integrates with the following third-party drivers and runtimes on your machine:\n• ViGEmBus (Nefarius Software Solutions) - virtual gamepad driver\n• Microsoft .NET 8 Desktop Runtime\n• Microsoft Visual C++ Redistributable\n\nThese components are governed by their respective licenses and privacy policies. Primora does not share your data with any of these providers.`,
   },
   {
     id: 'children',
@@ -60,7 +60,7 @@ const sections = [
 export default function Privacy() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = 'Privacy Statement — Primora';
+    document.title = 'Privacy Statement - Primora';
     return () => { document.title = 'Primora'; };
   }, []);
 

@@ -59,14 +59,14 @@ export default function Features() {
             className="text-sm md:text-base text-dim max-w-sm font-sans"
             variants={{ hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0, transition: { duration: 0.8, delay: 0.2, ease: [0.25,0.1,0.25,1] as const } } }}
           >
-            Every feature is built around the milliseconds that separate good from great.
+            What Primora does once your controller is plugged in.
           </motion.p>
         </motion.div>
 
         {/* Bento grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-5" style={{ perspective: '1400px' }}>
 
-          {/* Hardware Integrity — wide */}
+          {/* Hardware Integrity - wide */}
           <TiltCard
             className="md:col-span-7 rounded-3xl p-8 md:p-10 glass glass-hover relative overflow-hidden group"
             intensity={8}
@@ -113,7 +113,7 @@ export default function Features() {
             </div>
           </TiltCard>
 
-          {/* Universal Peripheral Stack — narrow */}
+          {/* Universal Peripheral Stack - narrow */}
           <TiltCard
             className="md:col-span-5 rounded-3xl p-8 md:p-10 glass glass-hover relative overflow-hidden"
             intensity={8}
@@ -144,7 +144,7 @@ export default function Features() {
             </p>
           </TiltCard>
 
-          {/* Intel card — full width */}
+          {/* Intel card - full width */}
           <TiltCard
             className="md:col-span-12 rounded-3xl p-10 md:p-14 relative overflow-hidden"
             intensity={4}
@@ -166,10 +166,10 @@ export default function Features() {
                   fontSize: 'clamp(1.4rem, 3.5vw, 2.2rem)',
                   textShadow: '0 2px 12px rgba(78,133,191,0.15)',
                 }}>
-                "Our mission is to bridge the gap between human intent and digital execution."
+                "Your controller should do what your hands meant, in every game."
               </p>
               <p className="mt-5 text-sm text-dim font-sans leading-relaxed max-w-xl mx-auto">
-                Primora is built on the foundations of the open-source community, with a focused evolution toward modern hardware synergy.
+                Primora is built on DS4Windows and the open-source work around it, updated for current controllers and Windows releases.
               </p>
             </div>
           </TiltCard>

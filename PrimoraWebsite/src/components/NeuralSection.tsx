@@ -273,12 +273,12 @@ export default function NeuralSection() {
               textShadow: '0 4px 20px rgba(78,133,191,0.1)',
             }}
           >
-            Inputs become{' '}
-            <em className="font-display italic accent-gradient-text">Instinct</em>
+            From stick{' '}
+            <em className="font-display italic accent-gradient-text">to screen</em>
           </h2>
           <p className="text-sm text-dim font-sans max-w-md mx-auto">
-            Every signal your controller sends flows through Primora's Neuro-Kinetic pipeline —
-            cleaned, profiled, and delivered in under a millisecond.
+            Primora smooths stick input with a One-Euro filter, applies your profile and passes
+            it to the game, adding under a millisecond of latency.
           </p>
         </motion.div>
 

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import HeroScene from './HeroScene';
 
-const ROLES = ['Precise.', 'Powerful.', 'Advanced.', 'Unstoppable.'];
+const ROLES = ['DualSense', 'DualShock 4', 'Switch Pro', 'Joy-Con'];
 
 export default function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -85,10 +85,10 @@ export default function Hero() {
           ref={eyebrowRef}
           className="text-[10px] text-dim uppercase tracking-[0.42em] mb-8 font-sans opacity-0"
         >
-          COLLECTION '26 — PRIMORA V2.0.0
+          PRIMORA V2.0.0 · CONTROLLER MAPPING FOR WINDOWS
         </p>
 
-        {/* ── Headline — pushed as big as the viewport allows ── */}
+        {/* ── Headline - pushed as big as the viewport allows ── */}
         <div ref={headRef} className="opacity-0 mb-7" style={{ perspective: '1400px' }}>
           <h1
             className="font-display italic leading-[0.86] tracking-tight"
@@ -105,7 +105,7 @@ export default function Hero() {
               ].join(', '),
             }}
           >
-            Absolute
+            Your pad,
           </h1>
           <h1
             className="font-display italic leading-[0.86] tracking-tight"
@@ -119,7 +119,7 @@ export default function Hero() {
               ].join(', '),
             }}
           >
-            Precision.
+            on Windows.
           </h1>
         </div>
 
@@ -133,15 +133,15 @@ export default function Hero() {
           >
             {ROLES[roleIndex]}
           </span>
-          {' '}software built for champions.
+          {' '}controller, working in Windows games.
         </p>
 
         <p
           ref={subRef}
           className="text-sm md:text-[0.95rem] text-dim/85 max-w-[400px] mb-12 font-sans leading-relaxed opacity-0"
         >
-          Primora v2.0.0 — Re-engineered from the ground up for peak performance.
-          Every axis. Every trigger. Every millisecond.
+          Remapping, gyro aim, stick smoothing and per-game profiles for
+          PlayStation and Nintendo controllers.
         </p>
 
         {/* CTAs */}

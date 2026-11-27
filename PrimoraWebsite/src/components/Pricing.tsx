@@ -43,10 +43,10 @@ export default function Pricing() {
             <div className="w-7 h-px" style={{ background: 'rgba(255,255,255,0.15)' }} />
           </div>
           <h2 className="font-display text-4xl md:text-5xl text-fg leading-tight">
-            Scale Your{' '}<em className="font-display italic text-fg/60">Performance</em>
+            Pick a{' '}<em className="font-display italic text-fg/60">plan</em>
           </h2>
           <p className="mt-3 text-sm text-dim font-sans max-w-sm mx-auto">
-            From free to pro — pick the tier that matches your ambition.
+            Start free. Upgrade for cloud sync and analytics.
           </p>
         </motion.div>
 

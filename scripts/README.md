@@ -17,7 +17,7 @@ Production-grade PowerShell scripts for building, testing, and deploying Primora
 
 ## Scripts Overview
 
-### 🏗️ Build & Development
+### Build & Development
 
 #### `Setup-Environment.ps1`
 Validates development environment prerequisites.
@@ -48,7 +48,7 @@ Builds the WPF application and website.
 
 ---
 
-### 📦 Installation & Deployment
+### Installation & Deployment
 
 #### `Install-Primora.ps1`
 User-friendly installer. Downloads and installs to %LOCALAPPDATA%\Primora.

@@ -6,7 +6,7 @@
     listed by hand. The previous hand-written list named seven files and was wrong in
     both directions: it omitted all 38 dependency assemblies and the localized satellite
     folders, and it referenced Actions.xml, Auto Profiles.xml, ControllerConfigs.xml,
-    LinkedProfiles.xml and Profiles.xml, which publish never produces — Primora writes
+    LinkedProfiles.xml and Profiles.xml, which publish never produces - Primora writes
     those into %AppData% at runtime.
 
     PublishDir is supplied by the build: -d PublishDir=<path to publish output>.

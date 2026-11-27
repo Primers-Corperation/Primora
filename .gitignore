@@ -130,11 +130,11 @@ PrimoraInstaller/Assets/Logo.png
 PrimoraInstaller/Assets/primora.ico
 
 # ============================================================================
-# Vendored build inputs — MUST stay tracked
+# Vendored build inputs - MUST stay tracked
 # ============================================================================
 # PrimoraApp/libs/ holds third-party assemblies that Primora.csproj references by
 # path (FakerInputWrapper, SharpOSC). They are build inputs, not build outputs, so
-# the blanket "*.exe"/"*.dll" rules above must not swallow them — that is exactly
+# the blanket "*.exe"/"*.dll" rules above must not swallow them - that is exactly
 # what broke every CI release build before v2.0.1. See docs/dev/vendored-libraries.md.
 #
 # The directory negations are load-bearing: the arch folders match the "[Xx]64/" and
